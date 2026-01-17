@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 C:\Users\rc611\Downloads\restapitestngframework\ApitestNgFramework\src\test\java\api\test\UserTest.java
 C:\Users\rc611\Downloads\restapitestngframework\ApitestNgFramework\src\test\java\api\utilities\DataProviders.java
 C:\Users\rc611\Downloads\restapitestngframework\ApitestNgFramework\src\test\java\api\endpoints\UserEndPoints.java
@@ -6,3 +7,11 @@ C:\Users\rc611\Downloads\restapitestngframework\ApitestNgFramework\src\test\java
 C:\Users\rc611\Downloads\restapitestngframework\ApitestNgFramework\src\test\java\api\endpoints\Routes.java
 C:\Users\rc611\Downloads\restapitestngframework\ApitestNgFramework\src\test\java\api\payload\User.java
 C:\Users\rc611\Downloads\restapitestngframework\ApitestNgFramework\src\test\java\api\test\DDTests.java
+=======
+D:\persnalusedata\javaprogrameclips\Automation\ApiFramework\src\test\java\resources\Utils.java
+D:\persnalusedata\javaprogrameclips\Automation\ApiFramework\src\test\java\resources\TestDataBuild.java
+D:\persnalusedata\javaprogrameclips\Automation\ApiFramework\src\test\java\cucumber\Options\TestRunner.java
+D:\persnalusedata\javaprogrameclips\Automation\ApiFramework\src\test\java\resources\APIResources.java
+D:\persnalusedata\javaprogrameclips\Automation\ApiFramework\src\test\java\stepDefination\StepDefination.java
+D:\persnalusedata\javaprogrameclips\Automation\ApiFramework\src\test\java\stepDefination\Hooks.java
+>>>>>>> ac4c7785f454282a9176af6287de147c0d203404
